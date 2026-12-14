@@ -123,7 +123,10 @@ path add ~/.local/bin
 # Add psql path on Mac
 path add /usr/local/opt/libpq/bin
 
-# Add Go paths
+if exists aqua; then
+  path add "$(aqua root-dir)/bin"
+fi
+
 if exists go; then
   path add "$(go env GOBIN)"
   path add "$(go env GOPATH)/bin"
