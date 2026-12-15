@@ -3,6 +3,9 @@ return {
   opts = {
     picker = {
       sources = {
+        explorer = {
+          hidden = true,
+        },
         files = {
           hidden = true,
         },
